@@ -8,13 +8,13 @@
   <br/><br/>
 
   <!-- ANIMATED DEVELOPER TAGLINE -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=00F5FF&center=true&vCenter=true&width=760&lines=SYSTEM+ONLINE+%E2%80%A2+Meganathan.R;FULL+STACK+DEVELOPER+%7C+IT+STUDENT;MODERN+WEB+DEVELOPMENT+%26+UI%2FUX;ARCHITECTING+SCALABLE+DIGITAL+EXPERIENCES" alt="Animated Tagline"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=00F5FF&center=true&vCenter=true&width=760&lines=SYSTEM+ONLINE+%E2%80%A2+Meganathan.R;FULL+STACK+DEVELOPER+%7C+3D+MODELER;MODERN+WEB+DEVELOPMENT+%26+3D+DESIGN;ARCHITECTING+SCALABLE+DIGITAL+EXPERIENCES" alt="Animated Tagline"/>
 
   <br/>
 
   ![Status](https://img.shields.io/badge/STATUS-ONLINE-00FF9C?style=for-the-badge&logo=statuspage&logoColor=050816)
   ![Role](https://img.shields.io/badge/ROLE-FULL%20STACK%20DEV-00E5FF?style=for-the-badge&logo=visualstudiocode&logoColor=050816)
-  ![Domain](https://img.shields.io/badge/DOMAIN-FULL%20STACK%20WEB-8A2BE2?style=for-the-badge&logo=react&logoColor=white)
+  ![Domain](https://img.shields.io/badge/DOMAIN-WEB%20%26%203D%20MODELING-8A2BE2?style=for-the-badge&logo=blender&logoColor=white)
 
 </div>
 
@@ -36,7 +36,7 @@ I engineer modern web applications and interactive digital experiences as a **Fu
 
 - 🎓 **Education:** IT Student
 - 💻 **Core Role:** Full Stack Developer
-- 🌐 **Focus Domains:** Full Stack Web Development & UI/UX
+- 🌐 **Focus Domains:** Full Stack Web Development, UI/UX & 3D Modeling
 - ⚡ **Philosophy:** Think Deep • Build Clean • Innovate Always
 
 <br/>
@@ -78,6 +78,7 @@ I engineer modern web applications and interactive digital experiences as a **Fu
 - 🎓 Currently pursuing **Information Technology (IT)** while building real-world full-stack applications.
 - 💻 **Developer Loop:** `Code` ➡️ `Debug` ➡️ `Learn` ➡️ `Innovate` ➡️ `Repeat`.
 - 🌐 Crafting responsive, high-impact user interfaces paired with reliable backend architectures.
+- 🎨 Exploring **3D Modeling** and interactive 3D visuals to bring creative digital worlds to life.
 - ⚡ Deeply curious about scalable backend architecture, modern developer tooling, and next-gen web tech.
 - 🧠 Passionate about solving complex problems with clean logic and creative UI/UX design.
 - 🎯 **Goal:** Build impactful software products that blend performance, reliability, and great design.
@@ -95,6 +96,7 @@ I engineer modern web applications and interactive digital experiences as a **Fu
 | **Frontend Engineering** | <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="Frontend"/> |
 | **Core Programming** | <img src="https://skillicons.dev/icons?i=java,python,c&theme=dark" alt="Programming"/> |
 | **Backend & Databases** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Backend"/> |
+| **3D Modeling & Graphics** | <img src="https://skillicons.dev/icons?i=blender,threejs&theme=dark" alt="3D Modeling"/> |
 | **Developer Workflow** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools"/> |
 
 </div>
