@@ -8,13 +8,13 @@
   <br/><br/>
 
   <!-- ANIMATED DEVELOPER TAGLINE -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=00F5FF&center=true&vCenter=true&width=760&lines=SYSTEM+ONLINE+%E2%80%A2+MEGANATHAN+ARUN+R;FULL+STACK+DEVELOPER+%7C+IT+STUDENT;WEB+DEVELOPMENT+%26+ARTIFICIAL+INTELLIGENCE;ARCHITECTING+SCALABLE+DIGITAL+EXPERIENCES" alt="Animated Tagline"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=00F5FF&center=true&vCenter=true&width=760&lines=SYSTEM+ONLINE+%E2%80%A2+MEGANATHAN+ARUN+R;FULL+STACK+DEVELOPER+%7C+IT+STUDENT;MODERN+WEB+DEVELOPMENT+%26+UI%2FUX;ARCHITECTING+SCALABLE+DIGITAL+EXPERIENCES" alt="Animated Tagline"/>
 
   <br/>
 
   ![Status](https://img.shields.io/badge/STATUS-ONLINE-00FF9C?style=for-the-badge&logo=statuspage&logoColor=050816)
   ![Role](https://img.shields.io/badge/ROLE-FULL%20STACK%20DEV-00E5FF?style=for-the-badge&logo=visualstudiocode&logoColor=050816)
-  ![Domain](https://img.shields.io/badge/DOMAIN-WEB%20%26%20AI-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
+  ![Domain](https://img.shields.io/badge/DOMAIN-FULL%20STACK%20WEB-8A2BE2?style=for-the-badge&logo=react&logoColor=white)
 
 </div>
 
@@ -32,11 +32,11 @@
 
 <br/><br/>
 
-I engineer modern web experiences and explore intelligent systems where **Web Development** meets **Artificial Intelligence**. I focus on transforming bold concepts into clean, interactive, and scalable digital products.
+I engineer modern web applications and interactive digital experiences as a **Full Stack Developer**. I focus on transforming bold concepts into clean, fast, and scalable digital products.
 
 - 🎓 **Education:** IT Student
 - 💻 **Core Role:** Full Stack Developer
-- 🤖 **Focus Domains:** Web Development & Artificial Intelligence
+- 🌐 **Focus Domains:** Full Stack Web Development & UI/UX
 - ⚡ **Philosophy:** Think Deep • Build Clean • Innovate Always
 
 <br/>
@@ -78,9 +78,9 @@ I engineer modern web experiences and explore intelligent systems where **Web De
 - 🎓 Currently pursuing **Information Technology (IT)** while building real-world full-stack applications.
 - 💻 **Developer Loop:** `Code` ➡️ `Debug` ➡️ `Learn` ➡️ `Innovate` ➡️ `Repeat`.
 - 🌐 Crafting responsive, high-impact user interfaces paired with reliable backend architectures.
-- 🤖 Deeply curious about **Artificial Intelligence**, modern developer tooling, and next-gen web tech.
+- ⚡ Deeply curious about scalable backend architecture, modern developer tooling, and next-gen web tech.
 - 🧠 Passionate about solving complex problems with clean logic and creative UI/UX design.
-- 🎯 **Goal:** Build impactful software products that blend performance, intelligence, and great design.
+- 🎯 **Goal:** Build impactful software products that blend performance, reliability, and great design.
 
 <br/>
 
