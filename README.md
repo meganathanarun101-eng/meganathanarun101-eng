@@ -1,14 +1,14 @@
-<!-- MEGA.NEXUS | MEGANATHAN ARUN R - DIGITAL DEVELOPER IDENTITY -->
+<!-- MEGA.NEXUS | Meganathan.R - DIGITAL DEVELOPER IDENTITY -->
 
 <div align="center">
 
   <!-- 1. PREMIUM HERO BANNER -->
-  <img width="100%" src="./assets/banner.png" alt="MEGANATHAN ARUN R - Full Stack Developer"/>
+  <img width="100%" src="./assets/banner.png" alt="Meganathan.R - Full Stack Developer"/>
 
   <br/><br/>
 
   <!-- ANIMATED DEVELOPER TAGLINE -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=00F5FF&center=true&vCenter=true&width=760&lines=SYSTEM+ONLINE+%E2%80%A2+MEGANATHAN+ARUN+R;FULL+STACK+DEVELOPER+%7C+IT+STUDENT;MODERN+WEB+DEVELOPMENT+%26+UI%2FUX;ARCHITECTING+SCALABLE+DIGITAL+EXPERIENCES" alt="Animated Tagline"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=00F5FF&center=true&vCenter=true&width=760&lines=SYSTEM+ONLINE+%E2%80%A2+Meganathan.R;FULL+STACK+DEVELOPER+%7C+IT+STUDENT;MODERN+WEB+DEVELOPMENT+%26+UI%2FUX;ARCHITECTING+SCALABLE+DIGITAL+EXPERIENCES" alt="Animated Tagline"/>
 
   <br/>
 
@@ -26,7 +26,7 @@
 <tr>
 <td width="65%" valign="middle">
 
-<h3>Hey, I'm Meganathan Arun R 👋</h3>
+<h3>Hey, I'm Meganathan.R 👋</h3>
 
 <code>&gt; INITIALIZING_PROFILE: FULL STACK DEVELOPER // IT STUDENT</code>
 
@@ -47,11 +47,11 @@ I engineer modern web applications and interactive digital experiences as a **Fu
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="./assets/profile-framed.png" width="235" alt="Meganathan Arun R - Portrait"/>
+<img src="./assets/profile-framed.png" width="235" alt="Meganathan.R - Portrait"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/ID-MEGANATHAN%20ARUN%20R-050816?style=for-the-badge&labelColor=00E5FF" alt="Identity Badge"/>
+<img src="https://img.shields.io/badge/ID-Meganathan.R-050816?style=for-the-badge&labelColor=00E5FF" alt="Identity Badge"/>
 
 </td>
 </tr>
@@ -174,7 +174,7 @@ I engineer modern web applications and interactive digital experiences as a **Fu
 
 > *"Code is the architecture where imagination turns into digital reality."*
 
-**`[ ⚡ MEGANATHAN ARUN R // MEGA.NEXUS DIGITAL IDENTITY ]`**
+**`[ ⚡ Meganathan.R // MEGA.NEXUS DIGITAL IDENTITY ]`**
 
 <br/>
 
