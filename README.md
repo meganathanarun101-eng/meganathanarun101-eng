@@ -136,6 +136,22 @@ I engineer modern web applications and interactive digital experiences as a **Fu
 
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+
+### ◈ `MISSION_03` // DESKTOP BUDDY
+
+> Windows Desktop Companion featuring an interactive virtual buddy, smart chat, water reminders, distraction management, customizable characters, and smart Downloads folder organization.
+
+![Tech](https://img.shields.io/badge/STACK-PYTHON%20DESKTOP-050816?style=flat-square&color=00E5FF)
+![Status](https://img.shields.io/badge/STATUS-NEW%20RELEASE-00FF9C?style=flat-square)
+
+<br/><br/>
+
+[![Explore Desktop Buddy](https://img.shields.io/badge/ACCESS_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=050816)](https://github.com/meganathanarun101-eng/desktop-_buddy-)
+
+</td>
+</tr>
 </table>
 
 ---
